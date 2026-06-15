@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sistem Profil Pelajar menggunakan HTML dan JavaScript." />
+  <title>Sistem Profil Pelajar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero" aria-label="Pengenalan Sistem Profil Pelajar">
+      <div>
+        <div class="badge">IPA4063 • Application Development Life Cycle</div>
+        <h1>Sistem Profil Pelajar</h1>
+        <p>
+          Aplikasi web ringkas dan moden untuk merekod serta memaparkan maklumat pelajar
+          menggunakan HTML, CSS dan JavaScript. Reka bentuk ini responsif, kemas dan sesuai
+          dipaparkan pada telefon, tablet dan komputer.
+        </p>
+      </div>
+
+      <div class="features">
+        <div class="feature"><span class="icon">✓</span> Borang maklumat pelajar lengkap</div>
+        <div class="feature"><span class="icon">⌄</span> Pilihan program menggunakan dropdown</div>
+        <div class="feature"><span class="icon">⚡</span> Paparan maklumat secara automatik</div>
+      </div>
+    </section>
+
+    <section class="form-card" aria-label="Borang Sistem Profil Pelajar">
+      <div class="form-header">
+        <h2>Borang Maklumat Pelajar</h2>
+        <p>Isi maklumat di bawah dan klik butang Papar Maklumat untuk melihat profil pelajar.</p>
+      </div>
+
+      <form id="profilForm">
+        <div class="input-group">
+          <label for="nama">Nama Pelajar</label>
+          <input type="text" id="nama" name="nama" placeholder="Contoh: ALD ZUKHRUF BIN SHAHRULHISAM" autocomplete="name" />
+        </div>
+
+        <div class="input-group">
+          <label for="program">Program</label>
+          <select id="program" name="program">
+            <option value="">-- Sila Pilih Program --</option>
+            <option value="Multimedia">Multimedia</option>
+            <option value="Rangkaian">Rangkaian</option>
+            <option value="CADD">CADD</option>
+            <option value="Perisian">Perisian</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label for="email">E-mel</label>
+          <input type="email" id="email" name="email" placeholder="Contoh: pelajar@email.com" autocomplete="email" />
+        </div>
+
+        <button type="submit" id="paparBtn">Papar Maklumat</button>
+        <div class="error" id="errorMessage" role="alert"></div>
+      </form>
+
+      <div class="result" id="result" aria-live="polite">
+        <h3>Maklumat Pelajar</h3>
+        <div class="info-row">
+          <div class="info-label">Nama Pelajar</div>
+          <div class="info-value" id="paparNama"></div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Program</div>
+          <div class="info-value" id="paparProgram"></div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">E-mel</div>
+          <div class="info-value" id="paparEmail"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
